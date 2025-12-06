@@ -1,0 +1,5 @@
+{
+  "name": "Contact Extractor AI",
+  "description": "A smart utility that extracts contact details like emails, phone numbers, and addresses from any URL using Gemini AI and Google Search.",
+  "requestFramePermissions": []
+}
